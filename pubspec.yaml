@@ -1,0 +1,25 @@
+name: libclash_vpn_service
+version: 0.12.15
+description: A Flutter plugin for libclash VPN services.
+homepage: https://github.com/qauzy/libclash-vpn-service
+repository: https://github.com/qauzy/libclash-vpn-service
+issue_tracker: https://github.com/qauzy/libclash-vpn-service/issues
+publish_to: 'none'
+
+environment:
+  sdk: '>=2.12.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+# Add other dependencies here
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: libclash_vpn_service
+        pluginClass: LibclashVpnService
+      ios:
+        pluginClass: LibclashVpnService
